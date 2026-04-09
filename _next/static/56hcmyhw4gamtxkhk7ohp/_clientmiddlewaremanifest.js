@@ -1,0 +1,1 @@
+{"id":"/_next/static/56hcmyhw4gamtxkhk7ohp/_clientmiddlewaremanifest.js","path":"/_next/static/56hcmyhw4gamtxkhk7ohp/_clientmiddlewaremanifest.js","sha":"9ae8c9aa991e3f34f0594f8c728c7fcc9fbb6f3d","mime_type":"application/javascript","size":96,"site_id":"133aba50-6259-4829-8233-f2eb6578c584","deploy_id":"69c85d4e6a68fd44d0e9735c"}
